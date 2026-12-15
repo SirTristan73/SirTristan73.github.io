@@ -19,6 +19,6 @@ Expected URL: https://sirtristan73.github.io/
 - Discord clipboard interaction: `script.js`
 - Official project artwork and original studio logo: `assets/`
 
-Selected projects: Desktop Doodle (5623230), Desktop Crush (5779040), Lustful Beauties: Forbidden Pleasures (4596020). Desktop Doodle credits both SpacePine Development and Vellum Games. Store buttons say “Explore on Steam” to remain accurate for both released and upcoming projects. The itch.io link points to the creator catalogue.
+Selected projects: Desktop Doodle (5623230), Desktop Crush (5779040), Lustful Beauties: Forbidden Pleasures (4596020), Godcraft Simulator (4326090). Desktop Doodle credits both SpacePine Development and Vellum Games. Store buttons say “Explore on Steam” to remain accurate for both released and upcoming projects. Godcraft Simulator also links directly to its itch.io page; the catalogue link points to the creator profile.
 
 Contact: pine1337@gmail.com · Discord tristanthemad.
